@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">LearnPrefs</string>
+    <string name="app_title">Learning Lessons</string>
+    <string name="settings">Settings</string>
+    <string name="language">Language</string>
+    <string name="text_size">Text Size</string>
+    <string name="small">Small</string>
+    <string name="medium">Medium</string>
+    <string name="large">Large</string>
+    <string name="save">Save</string>
+    <string name="saved">Settings saved</string>
+    <string name="preview_text">This is how lesson text will look.</string>
+
+    <string-array name="lesson_titles">
+        <item>Lesson 1: What is a Variable?</item>
+        <item>Lesson 2: Conditions (if / else)</item>
+        <item>Lesson 3: Loops</item>
+        <item>Lesson 4: Methods</item>
+        <item>Lesson 5: What is SharedPreferences?</item>
+    </string-array>
+
+    <string-array name="lesson_contents">
+        <item>A variable is a named place in memory that stores a value, such as a number or text. Example: int age = 20;</item>
+        <item>Conditions let the program make decisions. If the condition is true, one block runs; otherwise, the else block runs.</item>
+        <item>Loops repeat a block of code many times. The for loop is used when we know the number of repetitions, and the while loop runs as long as a condition is true.</item>
+        <item>A method is a block of code with a name that performs a specific task. We write it once and call it whenever we need it.</item>
+        <item>SharedPreferences is a simple way in Android to save small data as key-value pairs, such as user settings, so the data stays after the app is closed.</item>
+    </string-array>
+</resources>
